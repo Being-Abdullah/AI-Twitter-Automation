@@ -1,0 +1,6 @@
+selenium
+openai
+beautifulsoup4
+requests
+pytz
+python-dotenv

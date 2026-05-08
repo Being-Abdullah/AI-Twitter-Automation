@@ -1,0 +1,15 @@
+# Credentials and Secrets
+.env
+
+# Chrome Session Data (Contains your actual login)
+ChromeProfile/
+proxy_auth_plugin.zip
+
+# Python Virtual Environments
+venv/
+__pycache__/
+*.py[cod]
+
+# Local Data/Logs
+tweet_list.csv
+wb/
